@@ -1,1 +1,2 @@
-* [Home](Home.md)
+- [Home](Home)
+- [FAQ](FAQ)
