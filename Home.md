@@ -1,1 +1,1 @@
-Welcome to the catalog wiki!
+IOOS Catalog Wiki
